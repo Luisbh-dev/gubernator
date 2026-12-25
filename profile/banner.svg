@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="t d">
+<title id="t">Gubernator</title><desc id="d">Container orchestration for the machines you already have. The Gubernator emblem leads a formation of smaller shields.</desc>
+<defs><clipPath id="c"><rect width="1280" height="400" rx="18"/></clipPath></defs><g clip-path="url(#c)">
+<rect width="1280" height="400" fill="#1d1512"/>
+<polygon transform="translate(1002.0 -14.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ff6600" fill-opacity="0.9" stroke="none" stroke-width="15.5"/>
+<polygon transform="translate(1078.0 -14.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(1154.0 -14.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(1230.0 -14.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(1306.0 -14.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(964.0 70.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ff6600" fill-opacity="0.9" stroke="none" stroke-width="15.5"/>
+<polygon transform="translate(1040.0 70.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(1116.0 70.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(1192.0 70.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ff6600" fill-opacity="0.9" stroke="none" stroke-width="15.5"/>
+<polygon transform="translate(1268.0 70.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(1344.0 70.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(926.0 154.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(1002.0 154.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(1078.0 154.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ff6600" fill-opacity="0.9" stroke="none" stroke-width="15.5"/>
+<polygon transform="translate(1154.0 154.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(1230.0 154.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(1306.0 154.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(888.0 238.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ff6600" fill-opacity="0.9" stroke="none" stroke-width="15.5"/>
+<polygon transform="translate(964.0 238.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(1040.0 238.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(1116.0 238.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(1192.0 238.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(1268.0 238.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ff6600" fill-opacity="0.9" stroke="none" stroke-width="15.5"/>
+<polygon transform="translate(1344.0 238.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(850.0 322.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(926.0 322.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(1002.0 322.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ff6600" fill-opacity="0.9" stroke="none" stroke-width="15.5"/>
+<polygon transform="translate(1078.0 322.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(1154.0 322.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(1230.0 322.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<polygon transform="translate(1306.0 322.0) scale(0.1031)" points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ffffff" fill-opacity="0.035" stroke="#5a4138" stroke-width="15.5"/>
+<g transform="translate(84.0 66.0) scale(0.1625)"><polygon points="315,15 561,128 622,388 456,597 185,597 22,392 75,135" fill="#ff6600"/><polygon points="270,225 365,222 426,296 484,190 597,306 618,388 456,597 297,597 228,519 235,392 212,300" fill="#a84300"/><polygon points="315,105 364,222 317,257 270,225" fill="#fff"/><polygon points="487,184 426,296 369,281 365,222" fill="#fff"/><polygon points="533,368 406,389 383,335 426,296" fill="#fff"/><polygon points="417,517 321,432 348,381 406,389" fill="#fff"/><polygon points="228,519 235,392 292,382 321,432" fill="#fff"/><polygon points="107,374 212,300 256,338 235,392" fill="#fff"/><polygon points="147,190 270,225 267,283 212,300" fill="#fff"/></g>
+<text x="80" y="258" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="84" font-weight="700" letter-spacing="-2.5" fill="#fff">Gubernator</text>
+<text x="84" y="310" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="27" fill="#e9d9cf">Container orchestration for the machines you already have.</text>
+</g></svg>
